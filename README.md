@@ -1,2 +1,1 @@
 # Polymer plugin package index
-

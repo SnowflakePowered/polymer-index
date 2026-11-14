@@ -1,0 +1,22 @@
+name: Check index
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+env:
+  POLYMER_PACK_REPO: https://github.com/SnowflakePowered/polymer
+  POLYMER_PACK_REF: master
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install polymer-pack
+        run: cargo install --locked --git "$POLYMER_PACK_REPO" --branch "$POLYMER_PACK_REF" polymer-pack
+
+      - name: Check the index
+        run: polymer-pack check-index --fetch
