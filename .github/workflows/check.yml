@@ -5,10 +5,6 @@ on:
   push:
     branches: [master]
 
-env:
-  POLYMER_PACK_REPO: https://github.com/SnowflakePowered/polymer
-  POLYMER_PACK_REF: master
-
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -16,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Install polymer-pack
-        run: cargo install --locked --git "$POLYMER_PACK_REPO" --branch "$POLYMER_PACK_REF" polymer-pack
+        run: cargo install --locked polymer-pack --version ^0.1
 
       - name: Check the index
         run: polymer-pack check-index --fetch
