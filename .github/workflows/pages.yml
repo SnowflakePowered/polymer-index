@@ -36,6 +36,7 @@ jobs:
           python3 - <<'EOF'
           import json, tomllib
           from pathlib import Path
+          from urllib.parse import quote
           from urllib.request import urlopen
 
           def fetch(url):
@@ -49,9 +50,13 @@ jobs:
           repositories = []
           for path in sorted(Path("repos").glob("*/*.toml")):
               entry = tomllib.loads(path.read_text())
-              repo, ref = entry["repo"], entry.get("ref", "main")
+              repo = entry["repo"]
+              root = f"https://raw.githubusercontent.com/{repo}/{entry.get('ref', 'main')}"
               try:
-                  manifest = tomllib.loads(fetch(f"https://raw.githubusercontent.com/{repo}/{ref}/Polymer.toml"))
+                  manifest = tomllib.loads(fetch(f"{root}/Polymer.toml"))
+                  for plugin in manifest.get("plugin", []):
+                      if "icon" in plugin:
+                          plugin["icon"] = f"{root}/{quote(plugin['icon'])}"
               except (OSError, ValueError) as error:
                   print(f"::warning::keeping the published Polymer.toml of {repo}: {error}")
                   manifest = published.get(repo, {})
