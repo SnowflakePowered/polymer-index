@@ -1,0 +1,85 @@
+name: Publish index
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  push:
+    branches: [master]
+    paths:
+      - "repos/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  CNAME: plugin-index.polymer.gg
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Build index.json
+        run: |
+          python3 - <<'EOF'
+          import json, tomllib
+          from pathlib import Path
+          from urllib.request import urlopen
+
+          def fetch(url):
+              with urlopen(url, timeout=30) as response:
+                  return response.read().decode()
+
+          index = Path("index.json")
+          previous = json.loads(index.read_text())["repositories"] if index.exists() else []
+          published = {repository["entry"]["repo"]: repository["manifest"] for repository in previous}
+
+          repositories = []
+          for path in sorted(Path("repos").glob("*/*.toml")):
+              entry = tomllib.loads(path.read_text())
+              repo, ref = entry["repo"], entry.get("ref", "main")
+              try:
+                  manifest = tomllib.loads(fetch(f"https://raw.githubusercontent.com/{repo}/{ref}/Polymer.toml"))
+              except (OSError, ValueError) as error:
+                  print(f"::warning::keeping the published Polymer.toml of {repo}: {error}")
+                  manifest = published.get(repo, {})
+              repositories.append({"entry": entry, "manifest": manifest})
+              print(f"{repo}: {len(manifest.get('plugin', []))} plugin(s)")
+          index.write_text(json.dumps({"repositories": repositories}, indent=2) + "\n")
+          EOF
+          mkdir site
+          cp index.json site/
+          echo "$CNAME" > site/CNAME
+          touch site/.nojekyll
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v5
+
+      # The date changes daily, because GitHub disables the schedule of a repository without
+      # commits for 60 days
+      - name: Commit the index
+        run: |
+          date -u +%F > updated
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.json updated
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: update index"
+          git pull --rebase
+          git push
