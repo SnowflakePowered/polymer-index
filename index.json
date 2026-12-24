@@ -1,0 +1,1256 @@
+{
+  "repositories": [
+    {
+      "entry": {
+        "repo": "SnowflakePowered/polymer",
+        "ref": "master",
+        "keys": [
+          "RWRQYJNE9zUjShCvbmKBqVO8z0pHn6ndqRu+sKdaxvL7MtYw8xO0APrC"
+        ],
+        "official": true
+      },
+      "manifest": {
+        "plugin": [
+          {
+            "id": "ares",
+            "class": "emulator",
+            "path": "plugins/ares",
+            "name": "ares",
+            "description": "Multi-system emulation for Nintendo, Sega, NEC, SNK, Bandai, Atari, and PlayStation consoles.",
+            "icon": "plugins/ares/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.0.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261116-5/ares-0.0.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/ares-0.0.2.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.3",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/ares-0.0.3.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.4",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/ares-0.0.4.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "azahar",
+            "class": "emulator",
+            "path": "plugins/azahar",
+            "name": "Azahar",
+            "description": "Nintendo 3DS emulation.",
+            "icon": "plugins/azahar/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.0.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261116-5/azahar-0.0.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/azahar-0.0.2.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.3",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-8/azahar-0.0.3.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.4",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/azahar-0.0.4.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.5",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/azahar-0.0.5.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "cemu",
+            "class": "emulator",
+            "path": "plugins/cemu",
+            "name": "Cemu",
+            "description": "Nintendo Wii U emulation, with community graphics packs.",
+            "icon": "plugins/cemu/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.0.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261116-5/cemu-0.0.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/cemu-0.0.2.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.3",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/cemu-0.0.3.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.4",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/cemu-0.0.4.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "dolphin",
+            "class": "emulator",
+            "path": "plugins/dolphin",
+            "name": "Dolphin",
+            "description": "Nintendo GameCube and Wii emulation.",
+            "icon": "plugins/dolphin/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.0.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261116-5/dolphin-0.0.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/dolphin-0.0.2.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.3",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-8/dolphin-0.0.3.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.4",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/dolphin-0.0.4.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.5",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/dolphin-0.0.5.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "duckstation",
+            "class": "emulator",
+            "path": "plugins/duckstation",
+            "name": "DuckStation",
+            "description": "PlayStation emulation.",
+            "icon": "plugins/duckstation/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.0.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261116-5/duckstation-0.0.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/duckstation-0.0.2.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.3",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-8/duckstation-0.0.3.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.4",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/duckstation-0.0.4.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.5",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/duckstation-0.0.5.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "flycast",
+            "class": "emulator",
+            "path": "plugins/flycast",
+            "name": "Flycast",
+            "description": "Sega Dreamcast emulation.",
+            "icon": "plugins/flycast/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.0.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261116-5/flycast-0.0.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/flycast-0.0.2.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.3",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/flycast-0.0.3.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.4",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/flycast-0.0.4.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "melonds",
+            "class": "emulator",
+            "path": "plugins/melonds",
+            "name": "melonDS",
+            "description": "Nintendo DS emulation.",
+            "icon": "plugins/melonds/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.0.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261116-5/melonds-0.0.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/melonds-0.0.2.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.3",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/melonds-0.0.3.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.4",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/melonds-0.0.4.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "mgba",
+            "class": "emulator",
+            "path": "plugins/mgba",
+            "name": "mGBA",
+            "description": "Game Boy Advance emulation.",
+            "icon": "plugins/mgba/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.0.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/mgba-0.0.1/mgba-0.0.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/mgba-0.0.2.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.3",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/mgba-0.0.3.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.4",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/mgba-0.0.4.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "pcsx2",
+            "class": "emulator",
+            "path": "plugins/pcsx2",
+            "name": "PCSX2",
+            "description": "PlayStation 2 emulation.",
+            "icon": "plugins/pcsx2/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.0.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261116-5/pcsx2-0.0.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/pcsx2-0.0.2.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.3",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-8/pcsx2-0.0.3.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.4",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/pcsx2-0.0.4.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.5",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/pcsx2-0.0.5.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "ppsspp",
+            "class": "emulator",
+            "path": "plugins/ppsspp",
+            "name": "PPSSPP",
+            "description": "PlayStation Portable emulation.",
+            "icon": "plugins/ppsspp/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.0.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261116-5/ppsspp-0.0.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/ppsspp-0.0.2.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.3",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/ppsspp-0.0.3.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.4",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/ppsspp-0.0.4.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "retroarch",
+            "class": "emulator",
+            "path": "plugins/retroarch",
+            "name": "RetroArch",
+            "description": "PlayStation 2 and Nintendo 64 emulation through RetroArch with the LRPS2 and ParaLLEl N64 cores.",
+            "icon": "plugins/retroarch/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.0.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/retroarch-0.0.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/retroarch-0.0.2.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.3",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/retroarch-0.0.3.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "rpcs3",
+            "class": "emulator",
+            "path": "plugins/rpcs3",
+            "name": "RPCS3",
+            "description": "PlayStation 3 emulation.",
+            "icon": "plugins/rpcs3/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.0.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261116-5/rpcs3-0.0.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/rpcs3-0.0.2.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.3",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-8/rpcs3-0.0.3.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.4",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/rpcs3-0.0.4.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.5",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/rpcs3-0.0.5.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "ymir",
+            "class": "emulator",
+            "path": "plugins/ymir",
+            "name": "Ymir",
+            "description": "Sega Saturn emulation.",
+            "icon": "plugins/ymir/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.0.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261116-5/ymir-0.0.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/ymir-0.0.2.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.3",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/ymir-0.0.3.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.4",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/ymir-0.0.4.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "altirra",
+            "class": "emulator",
+            "path": "plugins/altirra",
+            "name": "Altirra",
+            "description": "Atari 5200 emulation.",
+            "icon": "plugins/altirra/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.0.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/altirra-0.0.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/altirra-0.0.2.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.3",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/altirra-0.0.3.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "atari800",
+            "class": "emulator",
+            "path": "plugins/atari800",
+            "name": "Atari800",
+            "description": "Atari 5200 emulation.",
+            "icon": "plugins/atari800/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.0.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/atari800-0.0.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/atari800-0.0.2.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.3",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/atari800-0.0.3.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "bigpemu",
+            "class": "emulator",
+            "path": "plugins/bigpemu",
+            "name": "BigPEmu",
+            "description": "Atari Jaguar emulation.",
+            "icon": "plugins/bigpemu/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.0.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/bigpemu-0.0.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/bigpemu-0.0.2.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.3",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/bigpemu-0.0.3.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "felix",
+            "class": "emulator",
+            "path": "plugins/felix",
+            "name": "Felix",
+            "description": "Atari Lynx emulation.",
+            "icon": "plugins/felix/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.0.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/felix-0.0.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/felix-0.0.2.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.3",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/felix-0.0.3.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "stella",
+            "class": "emulator",
+            "path": "plugins/stella",
+            "name": "Stella",
+            "description": "Atari 2600 emulation.",
+            "icon": "plugins/stella/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.0.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/stella-0.0.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/stella-0.0.2.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.3",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/stella-0.0.3.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "ps3",
+            "class": "platform",
+            "path": "plugins/ps3",
+            "name": "PlayStation 3",
+            "description": "PlayStation 3 console storage, firmware installation, and title updates.",
+            "icon": "plugins/ps3/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.1.0",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261116-5/ps3-0.1.0.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.1.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/ps3-0.1.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.1.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/ps3-0.1.2.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "discord",
+            "class": "service",
+            "path": "plugins/discord",
+            "name": "Discord",
+            "description": "Shows the game you are playing on your Discord profile.",
+            "icon": "plugins/discord/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.0.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-8/discord-0.0.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/discord-0.0.2.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.3",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/discord-0.0.3.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "retroachievements",
+            "class": "service",
+            "path": "plugins/retroachievements",
+            "name": "RetroAchievements",
+            "description": "RetroAchievements sign-in and achievement tracking.",
+            "icon": "plugins/retroachievements/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.0.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-8/retroachievements-0.0.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/retroachievements-0.0.2.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.3",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/retroachievements-0.0.3.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "launchbox",
+            "class": "scraper",
+            "path": "plugins/launchbox",
+            "name": "LaunchBox Games Database",
+            "description": "Game metadata and artwork from the LaunchBox Games Database.",
+            "icon": "plugins/launchbox/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.1.0",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261116-5/launchbox-0.1.0.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.1.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/launchbox-0.1.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.1.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/launchbox-0.1.2.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.1.3",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/launchbox-0.1.3.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "retroachievements-scraper",
+            "class": "scraper",
+            "path": "plugins/retroachievements-scraper",
+            "name": "RetroAchievements Hashes",
+            "description": "Game identification for RetroAchievements by content hash.",
+            "icon": "plugins/retroachievements-scraper/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.0.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-8/retroachievements-scraper-0.0.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/retroachievements-scraper-0.0.2.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.0.3",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/retroachievements-scraper-0.0.3.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "screenscraper",
+            "class": "scraper",
+            "path": "plugins/screenscraper",
+            "name": "ScreenScraper",
+            "description": "Game metadata and artwork from ScreenScraper.",
+            "icon": "plugins/screenscraper/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.1.0",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/screenscraper-0.1.0.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.1.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/screenscraper-0.1.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.1.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/screenscraper-0.1.2.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "shiragame",
+            "class": "scraper",
+            "path": "plugins/shiragame",
+            "name": "Shiragame",
+            "description": "Game identification by dump hashes and serials from the Shiragame database.",
+            "icon": "plugins/shiragame/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.1.0",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261116-5/shiragame-0.1.0.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.1.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/shiragame-0.1.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.1.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/shiragame-0.1.2.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.1.3",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/shiragame-0.1.3.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "horizon",
+            "class": "theme",
+            "path": "plugins/theme/horizon",
+            "name": "Horizon",
+            "description": "The Horizon theme.",
+            "icon": "plugins/theme/horizon/asset/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.1.0",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261116-5/horizon-0.1.0.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.1.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/horizon-0.1.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.1.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/horizon-0.1.2.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "vapor",
+            "class": "theme",
+            "path": "plugins/theme/vapor",
+            "name": "Vapor",
+            "description": "The Vapor theme.",
+            "icon": "plugins/theme/vapor/asset/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.1.0",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261116-5/vapor-0.1.0.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.1.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/vapor-0.1.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.1.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/vapor-0.1.2.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "mica",
+            "class": "theme",
+            "path": "plugins/theme/mica",
+            "name": "Mica",
+            "description": "The Mica theme.",
+            "icon": "plugins/theme/mica/asset/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.1.0",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261116-5/mica-0.1.0.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.1.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/mica-0.1.1.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.1.2",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/mica-0.1.2.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "glass",
+            "class": "theme",
+            "path": "plugins/theme/glass",
+            "name": "Glass",
+            "description": "The Glass theme.",
+            "icon": "plugins/theme/glass/asset/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.1.0",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/glass-0.1.0.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.1.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/glass-0.1.1.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "longhorn",
+            "class": "theme",
+            "path": "plugins/theme/longhorn",
+            "name": "Longhorn",
+            "description": "Renders installed Batocera EmulationStation themes.",
+            "icon": "plugins/theme/longhorn/asset/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.1.0",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/longhorn-0.1.0.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.1.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/longhorn-0.1.1.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "sleipnir",
+            "class": "theme",
+            "path": "plugins/theme/sleipnir",
+            "name": "Sleipnir",
+            "description": "Renders installed Pegasus Frontend themes.",
+            "icon": "plugins/theme/sleipnir/asset/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.1.0",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261222-7/sleipnir-0.1.0.asar",
+                "yanked": false
+              },
+              {
+                "version": "0.1.1",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/sleipnir-0.1.1.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "migration-esde",
+            "class": "migration",
+            "path": "plugins/migration-esde",
+            "name": "Import ES-DE",
+            "description": "Imports the games, favorites, play history and custom collections from an ES-DE or EmulationStation library.",
+            "icon": "plugins/migration-esde/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.1.0",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/migration-esde-0.1.0.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "migration-launchbox",
+            "class": "migration",
+            "path": "plugins/migration-launchbox",
+            "name": "Import LaunchBox",
+            "description": "Imports games, favorites, ratings, play history and playlists from a LaunchBox installation.",
+            "icon": "plugins/migration-launchbox/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.1.0",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/migration-launchbox-0.1.0.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "migration-openemu",
+            "class": "migration",
+            "path": "plugins/migration-openemu",
+            "name": "Import OpenEmu",
+            "description": "Imports the games, collections, ratings and play history from an OpenEmu game library.",
+            "icon": "plugins/migration-openemu/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.1.0",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/migration-openemu-0.1.0.asar",
+                "yanked": false
+              }
+            ]
+          },
+          {
+            "id": "migration-retroarch",
+            "class": "migration",
+            "path": "plugins/migration-retroarch",
+            "name": "Import RetroArch",
+            "description": "Imports the games in RetroArch playlists with their favourites and play time.",
+            "icon": "plugins/migration-retroarch/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "release": [
+              {
+                "version": "0.1.0",
+                "api": "^0.1",
+                "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/migration-retroarch-0.1.0.asar",
+                "yanked": false
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
