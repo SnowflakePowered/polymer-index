@@ -49,6 +49,13 @@
                 "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/ares-0.0.4.asar",
                 "yanked": false
               }
+            ],
+            "targets": [
+              "win-x64",
+              "win-arm64",
+              "macos-arm64",
+              "linux-x64",
+              "linux-arm64"
             ]
           },
           {
@@ -95,6 +102,9 @@
                 "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/azahar-0.0.5.asar",
                 "yanked": false
               }
+            ],
+            "targets": [
+              "win-x64"
             ]
           },
           {
@@ -135,6 +145,9 @@
                 "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/cemu-0.0.4.asar",
                 "yanked": false
               }
+            ],
+            "targets": [
+              "win-x64"
             ]
           },
           {
@@ -181,6 +194,13 @@
                 "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/dolphin-0.0.5.asar",
                 "yanked": false
               }
+            ],
+            "targets": [
+              "win-x64",
+              "win-arm64",
+              "macos-arm64",
+              "linux-x64",
+              "linux-arm64"
             ]
           },
           {
@@ -227,6 +247,11 @@
                 "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/duckstation-0.0.5.asar",
                 "yanked": false
               }
+            ],
+            "targets": [
+              "win-x64",
+              "linux-x64",
+              "linux-arm64"
             ]
           },
           {
@@ -267,6 +292,9 @@
                 "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/flycast-0.0.4.asar",
                 "yanked": false
               }
+            ],
+            "targets": [
+              "win-x64"
             ]
           },
           {
@@ -307,6 +335,12 @@
                 "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/melonds-0.0.4.asar",
                 "yanked": false
               }
+            ],
+            "targets": [
+              "win-x64",
+              "win-arm64",
+              "linux-x64",
+              "linux-arm64"
             ]
           },
           {
@@ -347,6 +381,11 @@
                 "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/mgba-0.0.4.asar",
                 "yanked": false
               }
+            ],
+            "targets": [
+              "win-x64",
+              "linux-x64",
+              "linux-arm64"
             ]
           },
           {
@@ -393,6 +432,9 @@
                 "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/pcsx2-0.0.5.asar",
                 "yanked": false
               }
+            ],
+            "targets": [
+              "win-x64"
             ]
           },
           {
@@ -433,6 +475,11 @@
                 "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/ppsspp-0.0.4.asar",
                 "yanked": false
               }
+            ],
+            "targets": [
+              "win-x64",
+              "linux-x64",
+              "linux-arm64"
             ]
           },
           {
@@ -467,6 +514,11 @@
                 "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/retroarch-0.0.3.asar",
                 "yanked": false
               }
+            ],
+            "targets": [
+              "win-x64",
+              "linux-x64",
+              "linux-arm64"
             ]
           },
           {
@@ -513,6 +565,33 @@
                 "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/rpcs3-0.0.5.asar",
                 "yanked": false
               }
+            ],
+            "targets": [
+              "win-x64",
+              "win-arm64",
+              "macos-arm64",
+              "linux-x64",
+              "linux-arm64"
+            ]
+          },
+          {
+            "id": "vita3k",
+            "class": "emulator",
+            "path": "plugins/vita3k",
+            "name": "Vita3K",
+            "description": "PlayStation Vita emulation.",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "targets": [
+              "win-x64",
+              "win-arm64",
+              "macos-arm64",
+              "linux-x64",
+              "linux-arm64"
             ]
           },
           {
@@ -553,6 +632,10 @@
                 "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/ymir-0.0.4.asar",
                 "yanked": false
               }
+            ],
+            "targets": [
+              "win-x64",
+              "win-arm64"
             ]
           },
           {
@@ -587,6 +670,9 @@
                 "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/altirra-0.0.3.asar",
                 "yanked": false
               }
+            ],
+            "targets": [
+              "win-x64"
             ]
           },
           {
@@ -621,6 +707,9 @@
                 "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/atari800-0.0.3.asar",
                 "yanked": false
               }
+            ],
+            "targets": [
+              "win-x64"
             ]
           },
           {
@@ -655,6 +744,10 @@
                 "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/bigpemu-0.0.3.asar",
                 "yanked": false
               }
+            ],
+            "targets": [
+              "win-x64",
+              "win-arm64"
             ]
           },
           {
@@ -689,6 +782,9 @@
                 "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/felix-0.0.3.asar",
                 "yanked": false
               }
+            ],
+            "targets": [
+              "win-x64"
             ]
           },
           {
@@ -723,6 +819,9 @@
                 "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/stella-0.0.3.asar",
                 "yanked": false
               }
+            ],
+            "targets": [
+              "win-x64"
             ]
           },
           {
@@ -757,6 +856,19 @@
                 "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/ps3-0.1.2.asar",
                 "yanked": false
               }
+            ]
+          },
+          {
+            "id": "psv",
+            "class": "platform",
+            "path": "plugins/psv",
+            "name": "PlayStation Vita",
+            "description": "PlayStation Vita console storage and firmware installation.",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
             ]
           },
           {
