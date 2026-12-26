@@ -1215,6 +1215,14 @@
                 "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-9/glass-0.1.1.asar",
                 "yanked": false
               }
+            ],
+            "targets": [
+              "win-x64",
+              "win-arm64",
+              "macos-x64",
+              "macos-arm64",
+              "linux-x64",
+              "linux-arm64"
             ]
           },
           {
