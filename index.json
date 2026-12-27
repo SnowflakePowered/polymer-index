@@ -644,7 +644,8 @@
             "targets": [
               "win-x64",
               "linux-x64",
-              "linux-arm64"
+              "linux-arm64",
+              "android-arm64"
             ]
           },
           {
@@ -718,6 +719,7 @@
             "path": "plugins/vita3k",
             "name": "Vita3K",
             "description": "PlayStation Vita emulation.",
+            "icon": "https://raw.githubusercontent.com/SnowflakePowered/polymer/master/plugins/vita3k/icon.png",
             "authors": [
               "SnowflakePowered"
             ],
@@ -743,7 +745,8 @@
               "win-arm64",
               "macos-arm64",
               "linux-x64",
-              "linux-arm64"
+              "linux-arm64",
+              "android-arm64"
             ]
           },
           {
@@ -1653,6 +1656,275 @@
                 "url": "https://github.com/SnowflakePowered/polymer/releases/download/plugins-20261224-10/migration-retroarch-0.1.0.asar",
                 "yanked": false
               }
+            ]
+          },
+          {
+            "id": "watermelonu",
+            "class": "emulator",
+            "path": "plugins/watermelonu",
+            "name": "WatermelonU",
+            "description": "Nintendo Wii U emulation on Android, based on Cemu.",
+            "icon": "https://raw.githubusercontent.com/SnowflakePowered/polymer/master/plugins/watermelonu/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ]
+          },
+          {
+            "id": "armsx1",
+            "class": "emulator",
+            "path": "plugins/armsx1",
+            "name": "ARMSX1",
+            "description": "PlayStation emulation on Android.",
+            "icon": "https://raw.githubusercontent.com/SnowflakePowered/polymer/master/plugins/armsx1/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "targets": [
+              "android-arm64"
+            ]
+          },
+          {
+            "id": "armsx2",
+            "class": "emulator",
+            "path": "plugins/armsx2",
+            "name": "ARMSX2",
+            "description": "PlayStation 2 emulation on Android, based on PCSX2.",
+            "icon": "https://raw.githubusercontent.com/SnowflakePowered/polymer/master/plugins/armsx2/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "targets": [
+              "android-arm64"
+            ]
+          },
+          {
+            "id": "armsx3",
+            "class": "emulator",
+            "path": "plugins/armsx3",
+            "name": "ARMSX3",
+            "description": "PlayStation 3 emulation on Android, based on RPCS3.",
+            "icon": "https://raw.githubusercontent.com/SnowflakePowered/polymer/master/plugins/armsx3/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "targets": [
+              "android-arm64"
+            ]
+          },
+          {
+            "id": "drastic",
+            "class": "emulator",
+            "path": "plugins/drastic",
+            "name": "DraStic",
+            "description": "Nintendo DS emulation on Android.",
+            "icon": "https://raw.githubusercontent.com/SnowflakePowered/polymer/master/plugins/drastic/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "targets": [
+              "android-arm64"
+            ]
+          },
+          {
+            "id": "seedlessds",
+            "class": "emulator",
+            "path": "plugins/seedlessds",
+            "name": "SeedlessDS",
+            "description": "Nintendo DS emulation on Android.",
+            "icon": "https://raw.githubusercontent.com/SnowflakePowered/polymer/master/plugins/seedlessds/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "targets": [
+              "android-arm64"
+            ]
+          },
+          {
+            "id": "snes9x-ex-plus",
+            "class": "emulator",
+            "path": "plugins/snes9x-ex-plus",
+            "name": "Snes9x EX+",
+            "description": "Super Nintendo emulation on Android.",
+            "icon": "https://raw.githubusercontent.com/SnowflakePowered/polymer/master/plugins/snes9x-ex-plus/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "targets": [
+              "android-arm64"
+            ]
+          },
+          {
+            "id": "myboy",
+            "class": "emulator",
+            "path": "plugins/myboy",
+            "name": "My Boy!",
+            "description": "Game Boy, Game Boy Color, and Game Boy Advance emulation on Android.",
+            "icon": "https://raw.githubusercontent.com/SnowflakePowered/polymer/master/plugins/myboy/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "targets": [
+              "android-arm64"
+            ]
+          },
+          {
+            "id": "pizza-boy-a-basic",
+            "class": "emulator",
+            "path": "plugins/pizza-boy-a-basic",
+            "name": "Pizza Boy A Basic",
+            "description": "Game Boy Advance emulation on Android.",
+            "icon": "https://raw.githubusercontent.com/SnowflakePowered/polymer/master/plugins/pizza-boy-a-basic/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "targets": [
+              "android-arm64"
+            ]
+          },
+          {
+            "id": "pizza-boy-a-pro",
+            "class": "emulator",
+            "path": "plugins/pizza-boy-a-pro",
+            "name": "Pizza Boy A Pro",
+            "description": "Game Boy Advance emulation on Android.",
+            "icon": "https://raw.githubusercontent.com/SnowflakePowered/polymer/master/plugins/pizza-boy-a-pro/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "targets": [
+              "android-arm64"
+            ]
+          },
+          {
+            "id": "pizza-boy-c-basic",
+            "class": "emulator",
+            "path": "plugins/pizza-boy-c-basic",
+            "name": "Pizza Boy C Basic",
+            "description": "Game Boy and Game Boy Color emulation on Android.",
+            "icon": "https://raw.githubusercontent.com/SnowflakePowered/polymer/master/plugins/pizza-boy-c-basic/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "targets": [
+              "android-arm64"
+            ]
+          },
+          {
+            "id": "pizza-boy-c-pro",
+            "class": "emulator",
+            "path": "plugins/pizza-boy-c-pro",
+            "name": "Pizza Boy C Pro",
+            "description": "Game Boy and Game Boy Color emulation on Android.",
+            "icon": "https://raw.githubusercontent.com/SnowflakePowered/polymer/master/plugins/pizza-boy-c-pro/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "targets": [
+              "android-arm64"
+            ]
+          },
+          {
+            "id": "pizza-boy-double-slice",
+            "class": "emulator",
+            "path": "plugins/pizza-boy-double-slice",
+            "name": "Pizza Boy Double Slice",
+            "description": "Nintendo DS emulation on Android.",
+            "icon": "https://raw.githubusercontent.com/SnowflakePowered/polymer/master/plugins/pizza-boy-double-slice/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "targets": [
+              "android-arm64"
+            ]
+          },
+          {
+            "id": "pizza-boy-sc-basic",
+            "class": "emulator",
+            "path": "plugins/pizza-boy-sc-basic",
+            "name": "Pizza Boy SC Basic",
+            "description": "Master System, Game Gear, and Genesis emulation on Android.",
+            "icon": "https://raw.githubusercontent.com/SnowflakePowered/polymer/master/plugins/pizza-boy-sc-basic/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "targets": [
+              "android-arm64"
+            ]
+          },
+          {
+            "id": "pizza-boy-sc-pro",
+            "class": "emulator",
+            "path": "plugins/pizza-boy-sc-pro",
+            "name": "Pizza Boy SC Pro",
+            "description": "Master System, Game Gear, and Genesis emulation on Android.",
+            "icon": "https://raw.githubusercontent.com/SnowflakePowered/polymer/master/plugins/pizza-boy-sc-pro/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "targets": [
+              "android-arm64"
+            ]
+          },
+          {
+            "id": "lemuroid",
+            "class": "emulator",
+            "path": "plugins/lemuroid",
+            "name": "Lemuroid",
+            "description": "Multi-system emulation with libretro cores on Android.",
+            "icon": "https://raw.githubusercontent.com/SnowflakePowered/polymer/master/plugins/lemuroid/icon.png",
+            "authors": [
+              "SnowflakePowered"
+            ],
+            "maintainers": [
+              "chyyran"
+            ],
+            "targets": [
+              "android-arm64"
             ]
           }
         ]
