@@ -1542,6 +1542,7 @@
             "path": "plugins/theme/silk",
             "name": "Silk",
             "description": "A Cocoon-inspired library and in-game overlay with downloadable and local Cocoon Shell themes.",
+            "icon": "https://raw.githubusercontent.com/SnowflakePowered/polymer/master/plugins/theme/silk/asset/icon.png",
             "authors": [
               "SnowflakePowered"
             ],
